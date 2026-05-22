@@ -1,0 +1,366 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: rgb(138, 75, 75);
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+html{
+    font-size: 10px;
+}
+
+nav{
+    width: 100%;
+    height: 100%;
+}
+
+.um{
+    width: 70%;
+    height: auto;
+    position: relative;
+    left: 30%;
+}
+
+.dois{
+ display: flex;
+ flex-direction: column;
+ position: relative;
+ bottom: 45em;
+ margin-left: 7em;
+}
+
+h1{
+    font-family: "Montserrat", sans-serif;
+    color: #0F1D33;
+    font-size: 5em;
+    position: relative;
+    top: 0.3em;
+}
+
+.qq{
+    font-family: "Montserrat", sans-serif;
+    color: #D49B3E;
+    font-size: 1.5em;
+    
+}
+
+.quatro{
+   font-family: "Open Sans", sans-serif;
+    position: relative;
+    color: #0F1D33;
+    font-size: 1em;
+    top: 2em;
+}
+
+
+img{
+    width: 6.5em;
+}
+
+.cls{
+    display: flex;
+    margin-left: 5em;
+    position: relative;
+    bottom: 42em;
+    gap: 3.5em;
+}
+
+.cinco{
+    display: flex;
+    align-items: center;
+}
+
+.seis{
+     display: flex;
+    align-items: center;
+}
+
+.sete{
+     display: flex;
+    align-items: center;
+}
+
+h2{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1em;
+    color: #0F1D33;
+}
+
+p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1em;
+    color: #0F1D33;
+}
+
+.Container{
+    display: flex;
+    justify-content: space-between;
+    gap: 7em;
+    position: absolute;
+}
+
+.kk{
+    width: 22em;
+    height: auto;
+}
+
+
+.cards{
+    position: absolute;
+    top: 2em;
+    left: 9em;
+}
+
+.card1{
+    background-color: white;
+    width: 15em;
+    height: 17em;
+    padding: 2.5em;
+    border-radius: 1em;
+    text-align: center;
+    box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    flex-direction: column;
+    position: absolute;
+    top: 450px;
+    left: 90px;
+    box-shadow: 0.3em 0.2em 1.5em rgb(109, 109, 109);
+}
+
+.card2{
+    background-color: white;
+    width: 15em;
+    height: 17em;
+    padding: 2.5em;
+    border-radius: 1em;
+    text-align: center;
+    box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    flex-direction: column;
+    position: absolute;
+    top: 45em;
+    left: 31em;
+    box-shadow: 0.3em 0.2em 1.5em rgb(109, 109, 109);
+}
+
+.card3{
+    background-color: white;
+    width: 15em;
+    height: 17em;
+    padding: 2.5em;
+    border-radius: 1em;
+    text-align: center;
+    box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    flex-direction: column;
+    position: absolute;
+    top: 45em;
+    margin-left: 53em;
+    box-shadow: 0.3em 0.2em 1.5em rgb(109, 109, 109);
+}
+
+.card4{
+   background-color: white;
+    width: 15em;
+    height: 17em;
+    padding: 2.5em;
+    border-radius: 1em;
+    text-align: center;
+    box-shadow: 0 0.4em 1em rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    flex-direction: column;
+    position: absolute;
+    top: 45em;
+    margin-left: 75em;
+    box-shadow: 0.3em 0.2em 1.5em rgb(109, 109, 109);
+}
+
+.cards img{
+    width: 15em;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1em;
+}
+
+.cards h2{
+    display: flex;
+    font-family: "Montserrat", sans-serif;
+    color: #0F1D33;
+    font-size: 2em;
+    width: 24em;
+    align-items: center;
+    position: absolute;
+    bottom: 9.5rem;
+}
+
+.l img {
+    display: flex;
+    position: absolute;
+    align-items: center;
+    bottom: 5em;
+    width: 13        mem;
+    left: 4em;
+}
+
+
+.m img{
+    position: absolute;
+    align-items: center;
+    bottom: 5em;
+    width: 13em;
+    left: 4em;
+}
+
+.cards p{
+    font-family: "'Open Sans', sans-serif";
+    color: #0F1D33;
+    font-size: 13px;
+    width: 170px;
+    align-items: center;
+    position: absolute;
+    bottom: 20px;
+    right: 13px;
+    bottom: 40px;
+
+}
+
+.cards h2{
+    font-size: 15px;
+
+}
+
+.dd{
+    font-family: "Montserrat", sans-serif;
+    color: #0F1D33;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 850px;
+}
+
+        .container{
+            width: 90%;
+            padding: 60px 40px;
+        }
+
+        .titulo{
+            text-align: center;
+            font-size: 38px;
+            color: #0d1b3d;
+            margin-bottom: 60px;
+        }
+
+        .processo{
+            max-width: 1200px;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            position: relative;
+        }
+
+
+        .processo::before{
+            content: "";
+
+            width: 84%;
+            height: 3px;
+
+            background-color: #d4a437;
+
+            position: absolute;
+
+            top: 45px;
+            left: 8%;
+
+            z-index: 0;
+        }
+
+        .passo{
+            width: 180px;
+            text-align: center;
+
+            position: relative;
+            z-index: 1;
+        }
+
+
+        .icone{
+            width: 90px;
+            height: 90px;
+
+            border: 3px solid #d4a437;
+            border-radius: 50%;
+
+            background-color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            margin: auto;
+        }
+
+
+        .icone img{
+            width: 40px;
+        }
+
+    
+
+        .numero{
+            width: 35px;
+            height: 35px;
+
+            border-radius: 50%;
+
+            background-color: #d4a437;
+            color: white;
+
+            font-weight: bold;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            margin: 15px auto;
+        }
+
+        .passo h2{
+            font-size: 22px;
+            color: #0d1b3d;
+
+            margin-bottom: 10px;
+        }
+
+        .passo p{
+            font-size: 14px;
+            color: #555;
+
+            line-height: 1.5;
+        }
+
+
+        @media(max-width: 900px){
+
+            .processo{
+                flex-direction: column;
+                align-items: center;
+                gap: 40px;
+            }
+
+            .processo::before{
+                display: none;
+            }
+
+        }
+
+
